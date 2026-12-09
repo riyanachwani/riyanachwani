@@ -1,75 +1,52 @@
-# 👋🏻 Hello!
+## Hi, I'm Riya 👋
 
-I'm **Riya Nachwani**, an innovative application developer from India with a knack for creative problem-solving. My expertise lies in Flutter and Java, and I’m passionate about developing impactful solutions and learning from every challenge I encounter.
+Software Engineer at **Hikigai**, building AI agent systems, developer platforms and Android apps, from architecture to production.
 
-I’m actively working on a variety of projects to further develop my skills and contribute to the tech community.
+- 🤖 AI agents and agentic workflows: agent orchestration, sub-agents, MCP servers and connectors
+- 📱 Android (Kotlin) and Flutter apps shipped to the Google Play Store, including healthcare apps with FHIR
+- ☁️ Cloud deployments on AWS and GCP with Docker, CI/CD pipelines and Cloud Run
+- ⚡ Real-time systems with WebSockets and WebRTC, plus Python and Node.js SDKs
 
-🌟 I am open to new opportunities, whether full-time or part-time, in the field of application development, particularly with Flutter and Java.
+📍 Indore, India
 
-For any inquiries or collaboration opportunities, feel free to contact me:
-[![Gmail Badge](https://img.shields.io/badge/-riyanachwani22@gmail.com-c14438?style=flat-square&logo=Gmail&logoColor=white&link=mailto:riyanachwani22@gmail.com)](mailto:riyanachwani22@gmail.com)
+---
 
-Explore more about my work: [GitHub Profile](https://github.com/riyanachwani) | [LinkedIn Profile](https://www.linkedin.com/in/riya-nachwani-91561b1a8/)
+### 🛠 Tech I work with
 
-## 🛠 Skills & Technologies
+- **Languages:** Kotlin · Python · TypeScript · JavaScript · Dart · Java
+- **Mobile:** Android (Jetpack, MVVM) · Flutter · Firebase · Google Play Console
+- **Backend & AI:** FastAPI · Node.js · Next.js · LLMs · AI Agents · Model Context Protocol (MCP) · Twilio
+- **Cloud & DevOps:** AWS (CodePipeline, ECR, IAM) · Google Cloud (Cloud Run) · Docker · GitHub Actions
+- **Data & Standards:** MySQL · MongoDB · SQLite · Cloud Firestore · FHIR
 
-### Programming Languages
-| Java | Dart | Python | C | C++ |
-|------|------|--------|---|-----|
-| ![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white) | ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white) | ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) | ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white) | ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white) |
+---
 
-### Frameworks & Libraries
-| Flutter | Firebase | Swing |
-|---------|----------|-------|
-| ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white) | ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black) | ![Swing](https://img.shields.io/badge/Swing-6D6E71?style=for-the-badge&logo=java&logoColor=white) |
+### 🚀 Featured projects
 
-### Databases
-| MySQL | MongoDB |
-|-------|---------|
-| ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white) | ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white) |
+| Project | What it is | Stack |
+|---|---|---|
+| [MediCare](https://github.com/riyanachwani/MediCare) | AI-powered healthcare Android app with FHIR Smart Data Capture forms and an MCP-based AI chat assistant | Kotlin, FHIR, MCP |
+| [AquaTrack](https://github.com/riyanachwani/AquaTrack) | Hydration tracker that sets a personal water goal and reminds you through the day | Flutter, Firebase |
+| [DigiMag](https://github.com/riyanachwani/DigiMag) | News app with real-time articles, sign-in, categories, favorites and dark mode | Flutter, Firestore |
+| [LeaveCare](https://github.com/riyanachwani/LeaveCare) | Employee leave system with requests, live balances and admin approvals | Flutter, Firestore |
+| [Finderly](https://github.com/riyanachwani/Finderly) | Finds nearby restaurants, cafes and turfs based on your location | Flutter, Firebase |
+| [PicStore](https://github.com/riyanachwani/PicStore) | Photo album app with search, lazy loading and offline storage | Java, Android |
 
-### Development Tools
-| GitHub | Postman |
-|--------|---------|
-| ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) | ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) |
+---
 
-### Web Technologies
-| HTML | CSS |
-|------|-----|
-| ![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white) | ![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white) |
+### 💼 Experience
 
-### Data Formats
-| JSON | XML | CSV |
-|------|-----|-----|
-| ![JSON](https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white) | ![XML](https://img.shields.io/badge/XML-0076A8?style=for-the-badge&logo=xml&logoColor=white) | ![CSV](https://img.shields.io/badge/CSV-0052CC?style=for-the-badge&logo=csv&logoColor=white) |
+**Software Engineer, Hikigai Inc.** · Mar 2025 – Present · Remote  
+Healthcare Android apps on the Play Store, an AI agent platform (no-code agent deployment, orchestration, MCP), GitHub-based deployments to AWS and GCP, real-time WebSocket/WebRTC infrastructure, and the platform's Python and Node.js SDKs. Led a 3-engineer team on an AI voice automation project with Twilio.
 
-### Platforms
-| Android | Linux | Ubuntu | Windows |
-|---------|--------|--------|---------|
-| ![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white) | ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) | ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white) | ![Windows](https://img.shields.io/badge/Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white) |
+**Mobile Application Developer, Self-employed** · Oct 2024 – Mar 2025  
+**Flutter Application Developer, ActivePresence (ORBOL Group)** · May 2024 – Oct 2024  
+**Mobile Application Developer Intern, Softwin Technologies** · Jan 2024 – May 2024
 
-## 🚀 Notable Projects
-- **[AquaTrack](https://github.com/riyanachwani/Aqua-Track):** An app that helps you stay hydrated with personalized reminders and easy tracking.
-- **[DigiMag](https://github.com/riyanachwani/DigiMag):** A dynamic Flutter-based digital magazine platform that integrates APIs for an enhanced user experience.
-- **[LeaveCare](https://github.com/riyanachwani/LeaveCare):** A comprehensive Flutter-based system for managing employee leave requests and real-time balance tracking.
-- **[WattWise](https://github.com/WattWiseSolutions/WattWise):** A Java application providing precise estimates of energy consumption and monthly bills.
-- **[Resume Builder](https://github.com/riyanachwani/ResumeBuilder):** A tool for creating professional resumes using Java, aimed at streamlining the resume-building process.
+🎓 MCA (9.69/10 CGPA) and BCA (9.86/10 CGPA), Medicaps University
 
-## 💼 Work Experience
-- **Mobile Application Developer** as a Freelancer (Oct 2024 – Present)
-  - Developed mobile applications using Flutter and native Android (Java), focusing on UI/UX improvements, performance optimization, and integrating third-party APIs.
-  - Collaborated with clients to create customized app solutions tailored to their business needs.
-  
-- **Mobile Application Developer** at Orbol Group (May 2024 – Oct 2024)
-  - Developed and maintained native Android applications using Java and Flutter apps.
-  - Focused on bug fixes, implementing new features, and writing clean, maintainable code.
-  - Contributed to documentation and collaborated with cross-functional teams to improve app performance.
+---
 
-- **Mobile Application Developer** at Softwin Technologies (Jan 2024 – May 2024)
-  - Assisted in native Android development using Java and Flutter app development.
-  - Optimized code for better efficiency and performance.
-  - Worked closely with senior developers to improve app functionality and user experience.
+### 💬 Let's connect
 
-## 💬 Let's Connect
-- **LinkedIn:** [Riya Nachwani](https://www.linkedin.com/in/riya-nachwani-91561b1a8/) - Let’s connect for professional opportunities and discussions.
-- **Email:** [riyanachwani22@gmail.com](mailto:riyanachwani22@gmail.com) - Reach out for detailed queries or collaboration.
+[LinkedIn](https://www.linkedin.com/in/riya-nachwani-91561b1a8/) · riyanachwani22@gmail.com

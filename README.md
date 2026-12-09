@@ -3,7 +3,7 @@
 Software Engineer at **Hikigai**, building AI agent systems, developer platforms and Android apps, from architecture to production.
 
 - 🤖 AI agents and agentic workflows: agent orchestration, sub-agents, MCP servers and connectors
-- 📱 Android (Kotlin) and Flutter apps shipped to the Google Play Store, including healthcare apps with FHIR
+- 📱 Android (Kotlin & Java) and Flutter apps shipped to the Google Play Store, including healthcare apps with FHIR
 - ☁️ Cloud deployments on AWS and GCP with Docker, CI/CD pipelines and Cloud Run
 - ⚡ Real-time systems with WebSockets and WebRTC, plus Python and Node.js SDKs
 

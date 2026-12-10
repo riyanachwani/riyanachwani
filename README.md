@@ -33,7 +33,7 @@ Software Engineer at **Hikigai**, building AI agent systems, developer platforms
 
 | Project | What it is | Stack |
 |---|---|---|
-| [MediCare](https://github.com/riyanachwani/MediCare) | AI-powered healthcare Android app with FHIR Smart Data Capture forms and an MCP-based AI chat assistant | Kotlin, FHIR, MCP |
+| [MediCare](https://github.com/riyanachwani/MediCare) | Healthcare Android app with FHIR Structured Data Capture intake forms, saved answers and real-time chat with notifications | Kotlin, FHIR, WebSockets |
 | [AquaTrack](https://github.com/riyanachwani/AquaTrack) | Hydration tracker that sets a personal water goal and reminds you through the day | Flutter, Firebase |
 | [DigiMag](https://github.com/riyanachwani/DigiMag) | News app with real-time articles, sign-in, categories, favorites and dark mode | Flutter, Firestore |
 | [LeaveCare](https://github.com/riyanachwani/LeaveCare) | Employee leave system with requests, live balances and admin approvals | Flutter, Firestore |

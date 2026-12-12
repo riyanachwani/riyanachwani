@@ -38,7 +38,7 @@ Software Engineer at **Hikigai**, building AI agent systems, developer platforms
 | [DigiMag](https://github.com/riyanachwani/DigiMag) | News magazine with a personal front page from The Guardian, followed sections, search, saved stories and dark mode | Flutter, Firebase, Guardian API |
 | [LeaveCare](https://github.com/riyanachwani/LeaveCare) | Employee leave app where staff request leave and track its status, and supervisors approve or decline requests | Flutter, Firebase |
 | [Finderly](https://github.com/riyanachwani/Finderly) | Finds nearby restaurants, cafes, turfs and more on a list and a map, with filters, directions and saved places | Flutter, OpenStreetMap, Firebase |
-| [PicStore](https://github.com/riyanachwani/PicStore) | Photo album app with search, lazy loading and offline storage | Java, Android |
+| [PicStore](https://github.com/riyanachwani/PicStore) | Photo album app with infinite scrolling, search, a full-screen viewer and favorites saved for offline viewing | Java, Android, Room |
 
 ---
 

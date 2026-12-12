@@ -37,7 +37,7 @@ Software Engineer at **Hikigai**, building AI agent systems, developer platforms
 | [AquaTrack](https://github.com/riyanachwani/AquaTrack) | Hydration tracker that works out a personal daily water goal, logs drinks in a tap and shows a seven-day history and drink schedule | Flutter, Firebase |
 | [DigiMag](https://github.com/riyanachwani/DigiMag) | News magazine with a personal front page from The Guardian, followed sections, search, saved stories and dark mode | Flutter, Firebase, Guardian API |
 | [LeaveCare](https://github.com/riyanachwani/LeaveCare) | Employee leave app where staff request leave and track its status, and supervisors approve or decline requests | Flutter, Firebase |
-| [Finderly](https://github.com/riyanachwani/Finderly) | Finds nearby restaurants, cafes and turfs based on your location | Flutter, Firebase |
+| [Finderly](https://github.com/riyanachwani/Finderly) | Finds nearby restaurants, cafes, turfs and more on a list and a map, with filters, directions and saved places | Flutter, OpenStreetMap, Firebase |
 | [PicStore](https://github.com/riyanachwani/PicStore) | Photo album app with search, lazy loading and offline storage | Java, Android |
 
 ---

@@ -40,6 +40,7 @@ Software Engineer at **Hikigai**, building AI agent systems, developer platforms
 | [Finderly](https://github.com/riyanachwani/Finderly) | Finds nearby restaurants, cafes, turfs and more on a list and a map, with filters, directions and saved places | Flutter, OpenStreetMap, Firebase |
 | [PicStore](https://github.com/riyanachwani/PicStore) | Photo album app with infinite scrolling, search, a full-screen viewer and favorites saved for offline viewing | Java, Android, Room |
 | [ResumeBuilder](https://github.com/riyanachwani/ResumeBuilder) | Desktop app that turns a form into a formatted one-page resume you can preview, print or save as a PDF | Java, Swing |
+| [WattWise](https://github.com/riyanachwani/WattWise) | Desktop app for tracking appliance energy use, estimating electricity bills and finding ways to cut costs | Java, Swing, MySQL |
 
 ---
 

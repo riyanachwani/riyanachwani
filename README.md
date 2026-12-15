@@ -1,6 +1,6 @@
 ## Hi, I'm Riya 👋
 
-Software Engineer at **Hikigai**, building AI agent systems, developer platforms and Android apps, from architecture to production.
+Software Engineer, building AI agent systems, developer platforms and Android apps, from architecture to production.
 
 - 🤖 AI agents and agentic workflows: agent orchestration, sub-agents, MCP servers and connectors
 - 📱 Android (Kotlin & Java) and Flutter apps shipped to the Google Play Store, including healthcare apps with FHIR
